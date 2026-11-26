@@ -20,7 +20,7 @@ spack:
     um:
       require:
       - '@13.8'
-      - model="vn13p8-am"
+      - model="vn13p8-ram"
       - um_ref="UKMO_vn13.8"
       - jules_ref="JULES_vn7.8"
       - ukca_ref="um13.8"
@@ -92,5 +92,5 @@ spack:
   repos:
     access_spack_packages:
       git: https://github.com/ACCESS-NRI/access-spack-packages.git
-      branch: api-v2
+      branch: add-vn13p8-ram3-model
       destination: $env/package-repos/access-spack-packages
