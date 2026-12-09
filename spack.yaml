@@ -20,7 +20,7 @@ spack:
     um:
       require:
       - '@13.8'
-      - model="vn13p8-am"
+      - model="vn13p8-ram"
       - um_ref="jules-fixes"
       - jules_ref="jules-fixes"
       - ukca_ref="jules-fixes"
@@ -52,7 +52,7 @@ spack:
       - site=nci-gadi
     gcom:
       require:
-      - '@8.4.1'
+      - '@8.4'
       - '+mpi'
     jasper:
       require:
