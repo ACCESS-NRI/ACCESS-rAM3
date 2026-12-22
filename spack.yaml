@@ -33,7 +33,7 @@ spack:
     # Indirect dependencies
     cable:
       require:
-      - '@2026.07.000
+      - '@2026.07.000'
       - 'library=access3'
       - fflags="-march=skylake-avx512 mtune=skylake-avx512"
     eccodes:
