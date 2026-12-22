@@ -29,7 +29,14 @@ spack:
       - shumlib_ref="um13.8"
       - ~DR_HOOK
       - +eccodes
+      - +cable
     # Indirect dependencies
+    cable:
+      require:
+      - '@2026.07.000
+      - 'library=access3'
+      - fflags="-march=skylake-avx512 mtune=skylake-avx512"
+      
     eccodes:
       require:
       - '@2.34.0'
