@@ -34,7 +34,8 @@ spack:
     cable:
       require:
       - '@2026.07.000'
-      - 'library=access3'
+      - library=access3
+      - ~mpi
       - fflags="-march=skylake-avx512 mtune=skylake-avx512"
     eccodes:
       require:
