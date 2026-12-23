@@ -12,7 +12,7 @@ spack:
   - _custom-scopes: [ukmo-restricted-scope]
   # Release database provenance information - packages for inclusion into the database, and packages just for injection into the modules
   - _provenance: [um]
-  - _injection: [openmpi, gcom]
+  - _injection: []
   specs:
   - access-ram3
   packages:
@@ -79,6 +79,10 @@ spack:
     # NOTE: Don't remove! This section is mandatory for the rAM3 suite to work correctly.
     default:
       tcl:
+        include:
+        - access-ram3
+        - um
+        - gcom
         all:
           environment:
             set:
